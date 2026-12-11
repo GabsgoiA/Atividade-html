@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D$ Luqi - UOTOTOGOKA</title>
+    <style>
+        body { background-color: #000000; color: #ffffff; font-family: 'Courier New', Courier, monospace; padding: 20px; line-height: 1.6; }
+        h1 { color: #ffcc00; font-size: 3rem; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 5px; text-align: center; }
+        h2, h3 { color: #ffcc00; text-align: center; }
+        nav { display: flex; justify-content: center; margin: 15px 0; }
+        nav ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; list-style: none; padding: 0; margin: 0; }
+        nav a { display: inline-block; color: #ffffff; text-decoration: none; font-weight: bold; text-transform: uppercase; padding: 8px 15px; border: 2px solid transparent; border-radius: 4px; transition: all 0.3s ease; }
+        
+        nav a:hover, nav a.active { 
+            background-color: #ffcc00; 
+            color: #000000; 
+            border-color: #ffcc00; 
+            box-shadow: 0 0 10px rgba(255, 204, 0, 0.6); 
+            transform: scale(1.05);
+        }
+
+        hr { border: none; border-top: 1px solid #ffcc00; margin: 20px 0; }
+
+        .destaque-midia { display: flex; flex-direction: column; gap: 20px; margin: 30px 0; align-items: center; }
+        img, video { max-width: 100%; height: auto; border: 3px solid #ffcc00; box-shadow: 0 0 15px rgba(255, 204, 0, 0.4); border-radius: 5px; }
+        @media (min-width: 768px) {
+            .destaque-midia { flex-direction: row; justify-content: center; }
+            .destaque-midia img, .destaque-midia video { width: 48%; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>D$ Luqi</h1>
+        <h2>UOTOTOGOKA</h2>
+        <hr>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Página Inicial</a></li>
+                <li><a href="prologo.html">Prólogo</a></li>
+                <li><a href="historia.html">História</a></li>
+                <li><a href="vivencia.html">Vivência</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <h2>Bem-vindo ao universo de UOTOTOGOKA</h2>
+            <p>Este site é uma homenagem ao artista <strong>D$ Luqi</strong> e ao seu álbum mais íntimo e desafiador, <strong>"UOTOTOGOKA"</strong> (2026). Aqui você vai encontrar informações sobre a origem do nome, a trajetória do rapper e as vivências que moldaram esse projeto.</p>
+            <p>Ouça o álbum completo no Spotify:</p>
+            <p><a href="https://open.spotify.com/album/40C3T5Bi4ejevhCibtbaVr" target="_blank" style="color: #ffcc00; font-weight: bold; text-decoration: underline;"> Ouvir UOTOTOGOKA no Spotify</a></p>
+        </section>
+
+        <section>
+            <h2>Sobre o Artista</h2>
+            <p>Lucas de Matos Martins, conhecido como D$ Luqi, é um rapper fluminense de Duque de Caxias. Ele começou sua carreira de forma independente após concluir a faculdade de Letras, compondo músicas enquanto lecionava. Seu som transita entre rap, rock, trap e jazz rap.</p>
+        </section>
+
+        <div class="destaque-midia">
+            <img src="dsluki.JPG" alt="Imagem do D$ Luqi">
+            <video src="dsloki.mp4" controls></video>
+        </div>
+    </main>
+    
+<footer>
+    <hr>
+    <p style="text-align: center;">
+        &copy; 2026 D$ Luqi. Todos os direitos reservados.<br><br>
+        Site criado por <strong style="color: #ffcc00;">Gabriel Farias</strong>.<br>
+        Este é o meu primeiro site! É uma honra ter escutado esse álbum assim que lançou no Spotify <3.
+    </p>
+</footer>
+
+</body>
+</html>
